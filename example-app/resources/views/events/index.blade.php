@@ -13,7 +13,7 @@
     <ul>
         @foreach($events as $event)
         <li>
-            {($event->title)}-{($event->place)}
+            {{$event->title}}-{{$event->place}}
             <a href="{{route('events.show',$event)}}">Подробнее</a>
         </li>
         @endforeach
